@@ -1,0 +1,17 @@
+# 1. Environment Secrets (Crucial)
+backend/.env
+.env
+
+# 2. Python (Virtual Env & Caches)
+venv/
+backend/__pycache__/
+*.pyc
+
+# 3. Frontend / Node Dependencies
+frontend/node_modules/
+frontend/dist/
+.eslintcache
+
+# 4. System Files
+.DS_Store
+Thumbs.db
